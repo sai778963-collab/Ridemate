@@ -1,0 +1,114 @@
+:root {
+  --app-bg: #f8fafc;
+  --app-surface: #ffffff;
+  --app-surface-soft: #f8fafc;
+  --app-text: #0f172a;
+  --app-muted: #64748b;
+  --app-border: #e2e8f0;
+  --app-primary: #2563eb;
+  --app-primary-dark: #1d4ed8;
+  --app-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
+  --app-strong-shadow: 0 22px 48px rgba(15, 23, 42, 0.18);
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+
+  font: 16px/145% var(--sans);
+  color: var(--app-text);
+  background: var(--app-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--app-bg);
+  color: var(--app-text);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+body.light-mode {
+  --app-bg: #f8fafc;
+  --app-surface: #ffffff;
+  --app-surface-soft: #f8fafc;
+  --app-text: #0f172a;
+  --app-muted: #64748b;
+  --app-border: #e2e8f0;
+  --app-primary: #2563eb;
+  --app-primary-dark: #1d4ed8;
+  --app-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
+  --app-strong-shadow: 0 22px 48px rgba(15, 23, 42, 0.18);
+  color-scheme: light;
+}
+
+body.dark-mode {
+  --app-bg: #020617;
+  --app-surface: #0f172a;
+  --app-surface-soft: #111c2f;
+  --app-text: #e5e7eb;
+  --app-muted: #94a3b8;
+  --app-border: #1e293b;
+  --app-primary: #60a5fa;
+  --app-primary-dark: #3b82f6;
+  --app-shadow: 0 16px 34px rgba(0, 0, 0, 0.36);
+  --app-strong-shadow: 0 24px 58px rgba(0, 0, 0, 0.48);
+  color-scheme: dark;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--app-text);
+}
+
+p {
+  margin: 0;
+}
+
+.card,
+.modal-content,
+.dropdown-menu {
+  background-color: var(--app-surface);
+  border-color: var(--app-border);
+  color: var(--app-text);
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+  background-color: var(--app-surface);
+  border-color: var(--app-border);
+  color: var(--app-text);
+}
+
+.form-control::placeholder {
+  color: var(--app-muted);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--app-surface);
+  border-color: var(--app-primary);
+  color: var(--app-text);
+  box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.18);
+}
+
+body.dark-mode .text-muted {
+  color: var(--app-muted) !important;
+}
+
+body.dark-mode .table,
+body.dark-mode .list-group-item {
+  color: var(--app-text);
+  background-color: var(--app-surface);
+  border-color: var(--app-border);
+}

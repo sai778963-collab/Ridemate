@@ -1,0 +1,113 @@
+.my-payments-page {
+  min-height: calc(100vh - 80px);
+  background: linear-gradient(180deg, var(--app-bg) 0%, var(--app-surface-soft) 100%);
+  padding: 34px 0;
+}
+
+.payments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.payments-kicker {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.payments-header h2 {
+  color: var(--app-text);
+  font-size: 34px;
+  font-weight: 850;
+  margin: 5px 0 0;
+}
+
+.payment-history-card {
+  background: var(--app-surface);
+  border: 1px solid var(--app-border);
+  border-radius: 18px;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
+}
+
+.payment-history-card .card-body {
+  padding: 24px;
+}
+
+.history-topline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.history-icon {
+  min-width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 850;
+}
+
+.payment-history-card h4 {
+  color: var(--app-text);
+  font-size: 26px;
+  font-weight: 850;
+  margin-bottom: 16px;
+}
+
+.history-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--app-border);
+}
+
+.history-row span {
+  color: var(--app-muted);
+  font-weight: 700;
+}
+
+.history-row strong {
+  color: var(--app-text);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.receipt-button {
+  border-radius: 13px;
+  font-weight: 800;
+  margin-top: 18px;
+  min-height: 46px;
+}
+
+@media (max-width: 620px) {
+  .my-payments-page {
+    padding: 22px 0;
+  }
+
+  .payments-header h2 {
+    font-size: 28px;
+  }
+
+  .history-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .history-row strong {
+    text-align: left;
+  }
+}

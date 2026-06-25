@@ -1,0 +1,185 @@
+.create-ride-page {
+  min-height: calc(100vh - 80px);
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.1), transparent 32%),
+    linear-gradient(180deg, var(--app-bg) 0%, var(--app-surface-soft) 100%);
+}
+
+.create-ride-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.create-ride-intro,
+.create-ride-card {
+  border: 1px solid var(--app-border);
+  border-radius: 20px;
+  box-shadow: 0 16px 34px rgba(15, 23, 42, 0.09);
+}
+
+.create-ride-intro {
+  background: linear-gradient(135deg, #0f172a, #1d4ed8);
+  color: #ffffff;
+  padding: 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.create-ride-kicker {
+  color: #93c5fd;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.create-ride-intro h1 {
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 850;
+  line-height: 1.08;
+  margin: 0 0 14px;
+}
+
+.create-ride-intro p {
+  color: #dbeafe;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 420px;
+}
+
+.ride-preview-card {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.ride-preview-card span {
+  color: #bfdbfe;
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.ride-preview-card strong {
+  color: #ffffff;
+  display: block;
+  font-size: 16px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.preview-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.2);
+  margin: 18px 0;
+}
+
+.create-ride-card {
+  background: var(--app-surface);
+  padding: 32px;
+}
+
+.form-heading {
+  margin-bottom: 24px;
+}
+
+.form-heading h2 {
+  color: var(--app-text);
+  font-size: 30px;
+  font-weight: 850;
+  margin: 0;
+}
+
+.create-ride-card .form-label {
+  color: var(--app-text);
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.create-ride-card .form-control,
+.create-ride-card .input-group-text {
+  border-color: var(--app-border);
+  border-radius: 12px;
+  min-height: 48px;
+}
+
+.create-ride-card .input-group .form-control {
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+}
+
+.create-ride-card .input-group-text {
+  background: var(--app-surface-soft);
+  color: var(--app-muted);
+  font-weight: 800;
+}
+
+.create-ride-card .form-control:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.16);
+}
+
+.form-footer {
+  align-items: center;
+  border-top: 1px solid var(--app-border);
+  display: flex;
+  gap: 18px;
+  justify-content: space-between;
+  margin-top: 26px;
+  padding-top: 22px;
+}
+
+.form-footer p {
+  color: var(--app-muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+.create-ride-submit {
+  border: none;
+  border-radius: 12px;
+  font-weight: 850;
+  min-height: 48px;
+  min-width: 170px;
+  padding: 0 24px;
+}
+
+@media (max-width: 991px) {
+  .create-ride-intro {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 575px) {
+  .create-ride-intro,
+  .create-ride-card {
+    border-radius: 16px;
+    padding: 24px;
+  }
+
+  .create-ride-intro h1 {
+    font-size: 30px;
+  }
+
+  .form-heading h2 {
+    font-size: 26px;
+  }
+
+  .form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .create-ride-submit {
+    width: 100%;
+  }
+}

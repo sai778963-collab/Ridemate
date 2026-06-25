@@ -1,0 +1,40 @@
+.page-title {
+  font-weight: 700;
+  color: var(--app-text);
+}
+
+.search-card {
+  background: var(--app-surface);
+  border: 1px solid var(--app-border);
+  border-radius: 15px;
+  box-shadow: var(--app-shadow);
+}
+
+.ride-card {
+  background: var(--app-surface);
+  border: 1px solid var(--app-border);
+  border-radius: 18px;
+  color: var(--app-text);
+  box-shadow: var(--app-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ride-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--app-strong-shadow);
+}
+
+.ride-route {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.icon {
+  margin-right: 8px;
+}
+
+.badge {
+  font-size: 13px;
+  padding: 8px 10px;
+  border-radius: 20px;
+}
